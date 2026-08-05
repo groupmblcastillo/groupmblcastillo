@@ -1,6 +1,6 @@
 <div align="center">
 
-### MBL Software / MBL Castillo Group E.I.R.L.
+### MBL Software / MBL Castillo Group S.A.C.
 
 Software a medida y APIs para el mercado peruano — desde Arequipa, Perú.
 
